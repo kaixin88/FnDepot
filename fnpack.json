@@ -1,0 +1,46 @@
+{
+  "schema_version": "2",
+  "source_info": {
+    "name": "快影自动追剧",
+    "author": "kaixin88",
+    "homepage": "https://github.com/kaixin88/kuaiying",
+    "description": "快影自动追剧（KuaiyingAuto）官方 FnDepot 应用源"
+  },
+  "apps": {
+    "KuaiyingAuto": {
+      "display_name": "快影自动追剧-影视助手",
+      "desc": "装在飞牛 NAS 上的影视聚合搜索与自动追剧助手：支持夸克网盘、百度网盘、光鸭云盘，搜豆瓣片源并校验后转存或下载，点「追剧」后定时巡检、有新集自动更新。夸克与百度用扫码或 Cookie 授权，光鸭用官方客户端扫码授权。",
+      "platform": [
+        "all"
+      ],
+      "categories": [
+        "影音娱乐"
+      ],
+      "icon_url": "./KuaiyingAuto/ICON.PNG",
+      "readme_url": "./KuaiyingAuto/README.md",
+      "bug_report_url": "https://github.com/kaixin88/kuaiying/issues",
+      "maintainer": "kaixin88",
+      "maintainer_url": "https://github.com/kaixin88/kuaiying",
+      "distributor": "kaixin88",
+      "distributor_url": "https://github.com/kaixin88/kuaiying",
+      "run_as": "package",
+      "install_type": "",
+      "is_docker": false,
+      "service_port": "18765",
+      "releases": {
+        "1.0.62": {
+          "changelog": "下载目录权限设置引导：设置页显示下载目录可用/不可用状态，新增「授权命令」一键复制（改第一行路径即可）；开启飞牛「授权目录」；无法写入时给出可操作提示。",
+          "updated_at": "2026-12-16T10:09:00+08:00",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "all": {
+              "download_url": "https://github.com/kaixin88/kuaiying/releases/download/v1.0.62/KuaiyingAuto-1.0.62.fpk",
+              "sha256": "ecb97ce7a5a9887d08fb2c211e732824cd490bc6e173aeaee326aecdad4a5a1",
+              "size": 21889692
+            }
+          }
+        }
+      }
+    }
+  }
+}
