@@ -35,7 +35,7 @@
           "packages": {
             "all": {
               "download_url": "https://github.com/kaixin88/kuaiying/releases/download/v1.0.62/KuaiyingAuto-1.0.62.fpk",
-              "sha256": "ecb97ce7a5a9887d08fb2c211e732824cd490bc6e173aeaee326aecdad4a5a1",
+              "sha256": "ecb97ce7a5a9887d08fb2c211e732824cd490bc6e173aeaeeb326aecdad4a5a1",
               "size": 21889692
             }
           }
