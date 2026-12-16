@@ -18,7 +18,7 @@ https://github.com/kaixin88/FnDepot
 - 更新说明：下载目录权限设置引导：设置页显示下载目录可用/不可用状态，新增「授权命令」一键复制（改第一行路径即可）；开启飞牛「授权目录」；无法写入时给出可操作提示。
 - 项目主页：https://github.com/kaixin88/kuaiying
 - 安装包直链：https://github.com/kaixin88/kuaiying/releases/download/v1.0.62/KuaiyingAuto-1.0.62.fpk
-- SHA256：`ecb97ce7a5a9887d08fb2c211e732824cd490bc6e173aeaee326aecdad4a5a1`
+- SHA256：`ecb97ce7a5a9887d08fb2c211e732824cd490bc6e173aeaeeb326aecdad4a5a1`
 
 ## 发布新版本
 
